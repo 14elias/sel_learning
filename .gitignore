@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+data_cache/
+results/
+results_smoke/
+*.pt
+*.npz
+.DS_Store
