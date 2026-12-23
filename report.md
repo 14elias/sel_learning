@@ -193,7 +193,7 @@ Holding everything else identical to `E2` and changing **only `τ_m ∈ {0.05, 0
 
 ---
 
-## 8. Judge-Ready Q&A Cheat Sheet
+## 8. Q&A Cheat Sheet
 
 1. **"If `E2` had `+13 pp` gap and `84.6%` pseudo-label accuracy, why didn't test accuracy climb toward `83.5%`?"**  
    Because easy classes (`Trouser`, `Sandal`) climbed `+5 pp` to `95.7%`, while persistent errors on overlapping classes (`Shirt`, `Pullover`) caused recall to drop `-2.5 pp` (`93%` error stickiness). Those gains and losses cancelled out in overall accuracy.
